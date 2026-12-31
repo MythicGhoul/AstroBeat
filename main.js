@@ -27,7 +27,9 @@ document.addEventListener("DOMContentLoaded", () => {
     if (logo.complete && !logo.naturalWidth) hideBrokenLogo();
   }
   $$(".brand-mark img").forEach(img => {
-    const fallback = () => { img.hidden = true; img.parentElement.textContent = "✦"; };
+    const mark = img.parentElement;
+    let didFallback = false;
+    const fallback = () => { if (didFallback || !mark) return; didFallback = true; img.hidden = true; mark.textContent = "✦"; };
     img.addEventListener("error", fallback);
     if (img.complete && !img.naturalWidth) fallback();
   });
@@ -66,8 +68,8 @@ document.addEventListener("DOMContentLoaded", () => {
     if (!foundry[key] || !foundryVideo) return;
     $$("[data-foundry]").forEach(b => b.setAttribute("aria-pressed", String(b === button)));
     $("#foundry-title").textContent = foundry[key][0]; $("#foundry-desc").textContent = foundry[key][1];
-    foundryVideo.pause(); foundryVideo.poster = "media/foundry-" + key + ".webp";
-    foundryVideo.src = "media/foundry-" + key + ".mp4";
+    foundryVideo.pause(); foundryVideo.poster = "foundry-" + key + ".webp";
+    foundryVideo.src = "foundry-" + key + ".mp4";
     foundryVideo.setAttribute("aria-label", button.textContent.trim() + " in-game footage");
     foundryVideo.load();
     if (!reduced.matches) foundryVideo.play().catch(() => {});

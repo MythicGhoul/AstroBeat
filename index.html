@@ -6,7 +6,7 @@
 <meta name="description" content="AstroBeat — a music-driven arcade space shooter. Build your ship, battle Titans, and survive the rhythm. Play the free Windows and Android demo.">
 <meta name="theme-color" content="#070611">
 <title>AstroBeat — Survive the Rhythm</title>
-<link rel="icon" href="media/astrobeat-icon.png">
+<link rel="icon" href="astrobeat-icon.png">
 <link rel="stylesheet" href="astrobeat-layout-v3.css">
 <link rel="stylesheet" href="astrobeat-cinematic.css">
 <script src="main.js" defer></script>
@@ -14,7 +14,7 @@
 <body class="cinematic-home" data-ambience="nebula">
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-header">
- <a class="site-brand" href="index.html" aria-label="AstroBeat home"><span class="brand-mark"><img src="media/astrobeat-icon.png" alt="" width="40" height="40"></span><span>ASTRO<span class="brand-pink">BEAT</span></span></a>
+ <a class="site-brand" href="index.html" aria-label="AstroBeat home"><span class="brand-mark"><img src="astrobeat-icon.png" alt="" width="40" height="40"></span><span>ASTRO<span class="brand-pink">BEAT</span></span></a>
  <button class="menu-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Open navigation"><span></span><span></span><span></span></button>
  <nav class="site-nav" id="site-nav" aria-label="Main navigation">
   <a href="#game">The Game</a><a href="#foundry">Foundry</a><a href="#titans">Titans</a><a href="#soundtrack">Music</a><a href="#news">Updates</a><a href="community.html">Community</a>
@@ -24,7 +24,7 @@
 <main id="main">
 <section class="opening" aria-labelledby="opening-title">
  <div class="opening-media" aria-hidden="true">
-  <video id="hero-video" class="motion-video" muted loop playsinline preload="none" poster="media/flight.webp" data-src="media/flight.mp4"></video>
+  <video id="hero-video" class="motion-video" muted loop playsinline preload="none" poster="flight.webp" data-src="flight.mp4"></video>
  </div>
  <div class="opening-shade"></div><div class="opening-grid"></div>
  <div class="opening-content wrap">
@@ -44,7 +44,7 @@
 <section id="game" class="section-block wrap">
  <div class="section-intro"><p class="eyebrow"><span></span> THE GAME</p><h2>One pilot.<br><em>An endless pulse.</em></h2><p>Every track reshapes the battlefield. Dodge, destroy, collect upgrades and time your abilities as the music builds toward its finale.</p></div>
  <div class="gameplay-feature">
-  <div class="footage-frame"><video class="preview-video" controls muted playsinline preload="none" poster="media/flight.webp" src="media/flight.mp4" aria-label="AstroBeat gameplay preview"></video><span class="media-label">GAMEPLAY PREVIEW</span></div>
+  <div class="footage-frame"><video class="preview-video" controls muted playsinline preload="none" poster="flight.webp" src="flight.mp4" aria-label="AstroBeat gameplay preview"></video><span class="media-label">GAMEPLAY PREVIEW</span></div>
   <div class="feature-details"><div class="data-stack"><span class="mini-icon">◈</span><div><h3>Combat that follows the music</h3><p>Enemy waves, intensity and the action evolve with your chosen track.</p></div></div><div class="data-stack"><span class="mini-icon">ϟ</span><div><h3>Take control of the chaos</h3><p>Phase Dash, Overdrive, shielding and powerful pickups give every flight its own rhythm.</p></div></div><div class="data-stack"><span class="mini-icon">◎</span><div><h3>Classic or Endless</h3><p>Survive a single song or build an increasingly powerful loadout across consecutive tracks.</p></div></div><a class="text-action" href="game.html">Discover the full game <span>↗</span></a><a class="text-action subtle" href="modes.html">Explore game modes <span>↗</span></a></div>
  </div>
 </section>
@@ -52,7 +52,7 @@
 <section id="foundry" class="section-block foundry-section"><div class="wrap">
  <div class="section-intro split"><div><p class="eyebrow"><span></span> SHIP FOUNDRY</p><h2>Build your own<br><em>signature.</em></h2></div><p>Make your starfighter yours. Mix distinct ship parts, tune your equipped modules and personalise its colours and trim. Explore real footage of the development build below.</p></div>
  <div class="foundry-layout">
-  <div class="foundry-media footage-frame"><video id="foundry-video" controls muted playsinline preload="metadata" poster="media/foundry-chassis.webp" src="media/foundry-chassis.mp4" aria-label="Chassis customisation footage"></video><span class="media-label">ACTUAL SHIP FOUNDRY</span></div>
+  <div class="foundry-media footage-frame"><video id="foundry-video" controls muted playsinline preload="metadata" poster="foundry-chassis.webp" src="foundry-chassis.mp4" aria-label="Chassis customisation footage"></video><span class="media-label">ACTUAL SHIP FOUNDRY</span></div>
   <div class="foundry-console">
    <div class="console-title"><span>FLIGHT HANGAR</span><span class="console-indicator">● PREVIEW</span></div>
    <div class="selector-row" role="group" aria-label="Choose a Ship Foundry footage preview">
@@ -69,7 +69,7 @@
 
 <section id="titans" class="section-block wrap">
  <div class="section-intro split"><div><p class="eyebrow"><span></span> TITAN ENCOUNTERS</p><h2>They don't go down<br><em>without a fight.</em></h2></div><p>Taking on a Titan means reading its warnings, changing your position and adapting as the fight evolves across multiple phases.</p></div>
- <div class="titan-layout"><div class="titan-copy"><p class="tiny-title">THREAT ANALYSIS</p><div class="titan-tabs" role="group" aria-label="Titan attack details"><button type="button" class="selector" data-titan="phases" aria-pressed="true">Phases</button><button type="button" class="selector" data-titan="mines" aria-pressed="false">Minefields</button><button type="button" class="selector" data-titan="anomalies" aria-pressed="false">Anomalies</button></div><div aria-live="polite"><h3 id="titan-title">Evolving threats</h3><p id="titan-desc">Break through each phase of a Titan battle. Watch for changing patterns and use the telegraphs to find your next opening.</p></div><a class="text-action" href="events.html">Explore encounters <span>↗</span></a></div><div class="footage-frame titan-media"><video controls muted playsinline preload="none" poster="media/titan.webp" src="media/titan.mp4" aria-label="Recorded Titan combat preview"></video><span class="media-label">ACTUAL TITAN COMBAT</span></div></div>
+ <div class="titan-layout"><div class="titan-copy"><p class="tiny-title">THREAT ANALYSIS</p><div class="titan-tabs" role="group" aria-label="Titan attack details"><button type="button" class="selector" data-titan="phases" aria-pressed="true">Phases</button><button type="button" class="selector" data-titan="mines" aria-pressed="false">Minefields</button><button type="button" class="selector" data-titan="anomalies" aria-pressed="false">Anomalies</button></div><div aria-live="polite"><h3 id="titan-title">Evolving threats</h3><p id="titan-desc">Break through each phase of a Titan battle. Watch for changing patterns and use the telegraphs to find your next opening.</p></div><a class="text-action" href="events.html">Explore encounters <span>↗</span></a></div><div class="footage-frame titan-media"><video controls muted playsinline preload="none" poster="titan.webp" src="titan.mp4" aria-label="Recorded Titan combat preview"></video><span class="media-label">ACTUAL TITAN COMBAT</span></div></div>
 </section>
 
 <section id="soundtrack" class="section-block audio-section"><div class="wrap audio-layout">
@@ -77,19 +77,19 @@
  <div class="audio-console"><div class="console-title"><span>ASTROBEAT AUDIO FEED</span><span class="console-indicator">● SOUND SAMPLE</span></div>
   <div id="spectrum" class="spectrum" aria-hidden="true"></div>
   <div class="audio-track"><div class="track-art">♫</div><div><b>AstroBeat gameplay mix</b><span>Soundtrack preview · 16 sec</span></div></div>
-  <audio id="preview-audio" controls preload="none" src="media/soundtrack-preview.m4a">Your browser does not support audio playback.</audio>
+  <audio id="preview-audio" controls preload="none" src="soundtrack-preview.m4a">Your browser does not support audio playback.</audio>
   <p class="small-text">Sound is off until you press play.</p>
  </div>
 </div></section>
 
 <section id="trailer" class="section-block wrap">
  <div class="section-intro split"><div><p class="eyebrow"><span></span> SHOWCASE</p><h2>See AstroBeat<br><em>in motion.</em></h2></div><a class="text-action" href="showcase.html">More trailers &amp; screenshots <span>↗</span></a></div>
- <div class="trailer-grid"><article class="video-card ab-trailer"><div class="video-slot" style="background-image:url('media/flight.webp')"><button class="play" data-video="oRAzgyFB8Mg" data-title="Official AstroBeat trailer" type="button">▶ Play official trailer</button></div><div class="video-info"><h3>AstroBeat official trailer</h3><a href="https://www.youtube.com/watch?v=oRAzgyFB8Mg">Watch on YouTube ↗</a></div></article><article class="video-card ab-trailer"><div class="video-slot" style="background-image:url('media/titan.webp')"><button class="play" data-video="kOnEw2jihhM" data-title="Gameplay trailer 2" type="button">▶ Play gameplay trailer</button></div><div class="video-info"><h3>Gameplay trailer 2</h3><a href="https://www.youtube.com/watch?v=kOnEw2jihhM">Watch on YouTube ↗</a></div></article></div>
+ <div class="trailer-grid"><article class="video-card ab-trailer"><div class="video-slot" style="background-image:url('flight.webp')"><button class="play" data-video="oRAzgyFB8Mg" data-title="Official AstroBeat trailer" type="button">▶ Play official trailer</button></div><div class="video-info"><h3>AstroBeat official trailer</h3><a href="https://www.youtube.com/watch?v=oRAzgyFB8Mg">Watch on YouTube ↗</a></div></article><article class="video-card ab-trailer"><div class="video-slot" style="background-image:url('titan.webp')"><button class="play" data-video="kOnEw2jihhM" data-title="Gameplay trailer 2" type="button">▶ Play gameplay trailer</button></div><div class="video-info"><h3>Gameplay trailer 2</h3><a href="https://www.youtube.com/watch?v=kOnEw2jihhM">Watch on YouTube ↗</a></div></article></div>
 </section>
 
 <section id="news" class="section-block news-section"><div class="wrap">
  <div class="section-intro split"><div><p class="eyebrow"><span></span> DEVELOPMENT LOG</p><h2>Always<br><em>evolving.</em></h2></div><a class="text-action" href="updates.html">Full development roadmap <span>↗</span></a></div>
- <div class="news-grid"><a class="news-card" href="updates.html"><img src="media/foundry-paint.webp" alt="Ship Foundry custom paint preview" loading="lazy"><div><span>v0.15.8 · DEVELOPMENT</span><h3>Arcade in Motion</h3><p>Menu presentation, motion and continued refinement.</p></div></a><a class="news-card" href="updates.html"><img src="media/foundry-chassis.webp" alt="Ship Foundry chassis preview" loading="lazy"><div><span>v0.15.x · DEVELOPMENT</span><h3>Ship Foundry</h3><p>Distinct ship parts, modules, colours and trim.</p></div></a><a class="news-card" href="updates.html"><img src="media/titan.webp" alt="Titan encounter" loading="lazy"><div><span>EARLIER DEVELOPMENT</span><h3>Titans evolved</h3><p>Multi-phase encounters, attack telegraphs and dramatic victories.</p></div></a></div>
+ <div class="news-grid"><a class="news-card" href="updates.html"><img src="foundry-paint.webp" alt="Ship Foundry custom paint preview" loading="lazy"><div><span>v0.15.8 · DEVELOPMENT</span><h3>Arcade in Motion</h3><p>Menu presentation, motion and continued refinement.</p></div></a><a class="news-card" href="updates.html"><img src="foundry-chassis.webp" alt="Ship Foundry chassis preview" loading="lazy"><div><span>v0.15.x · DEVELOPMENT</span><h3>Ship Foundry</h3><p>Distinct ship parts, modules, colours and trim.</p></div></a><a class="news-card" href="updates.html"><img src="titan.webp" alt="Titan encounter" loading="lazy"><div><span>EARLIER DEVELOPMENT</span><h3>Titans evolved</h3><p>Multi-phase encounters, attack telegraphs and dramatic victories.</p></div></a></div>
 </div></section>
 
 <section class="ambience-section wrap" aria-labelledby="ambience-title"><div><p class="eyebrow"><span></span> SITE AMBIENCE</p><h2 id="ambience-title">Choose your atmosphere.</h2><p>Change this website's cosmic lighting.</p></div><div class="ambience-options" role="group" aria-label="Website ambience"><button class="ambience-option nebula" data-ambience="nebula" type="button" aria-pressed="true"><span></span>Neon nebula</button><button class="ambience-option aurora" data-ambience="aurora" type="button" aria-pressed="false"><span></span>Aurora</button><button class="ambience-option void" data-ambience="void" type="button" aria-pressed="false"><span></span>Deep space</button></div></section>
