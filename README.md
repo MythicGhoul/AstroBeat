@@ -1,15 +1,26 @@
-# AstroBeat official hub — GitHub Pages
+# AstroBeat — Cinematic Website Redesign
 
-## Publish
-Extract the ZIP. Upload all **contents**, including all image files, HTML pages, CSS, and JavaScript, to the root of MythicGhoul/AstroBeat on GitHub. Commit to main. In Settings → Pages select Deploy from a branch, main, / (root), Save. HTTPS and deployment may take several minutes. The expected homepage is https://mythicghoul.github.io/AstroBeat/ and the privacy URL is https://mythicghoul.github.io/AstroBeat/privacy.html (case-sensitive repository path).
+## Update the existing GitHub Pages site
 
-For browser testing, open index.html or run python -m http.server from this folder. All navigation uses relative links. Artwork from the existing itch page is stored directly in the repository root, alongside the HTML and CSS. No third-party requests occur unless the visitor follows an external link or activates a YouTube trailer.
+1. Download/unzip this package.
+2. In the existing **MythicGhoul/AstroBeat** GitHub repository, upload the **contents** of this ZIP to the repository root (including the complete `media/` directory). Preserve the directory structure.
+3. Replace existing files with matching names. **Do not delete the existing image assets**, including `logo.png`, `gameplay1.png`, `gameplay2.png`, `gameplay3.png`, `gameplay5.png` and `background.jpg`. They are reused from the existing published website; the previous layout update ZIP did not contain the original images.
+4. Commit to the existing publishing branch. GitHub Pages should redeploy automatically; allow it time to update. Homepage: https://mythicghoul.github.io/AstroBeat/ — privacy: https://mythicghoul.github.io/AstroBeat/privacy.html
 
-## Keep the hub current
-Each .html file is standalone. Edit the content and status labels as releases are published. astrobeat-layout-v3.css is shared. The old style.css can be left in the repository; pages no longer reference it. main.js activates trailer players and the showcase lightbox. Do not publish the Unity source, player files, credentials or signing keys here. Demo download buttons point to official itch.io listings, not to source code. The featured version v0.11.13 is development history as of 29 Dec 2026; itch public demo versions may differ.
+Keep the previous ZIP as your rollback, or use GitHub commit history. No Unity source, player files, credentials or signing keys are needed on the website.
 
-## Privacy policy — verify before submission
-The policy is a draft based on the provided latest cumulative source patch (not a full Unity project or the final signed Android AAB). Before using it for Google Play, confirm the app's actual permissions, imported-song access, Unity/third-party SDKs, analytics, diagnostics, crash reporting, backup behavior, data safety declaration, support-message retention practices and actual developer identity/contact. Verify the current Android edition has no SDK or network collection not disclosed, and add an accurate privacy email or other direct mechanism if preferred. If any data collection/sharing, SDKs or services differ, update the policy first. Add the privacy policy link in the Android app as well as Play Console; confirm the site is live and accessible without login. The website itself uses no analytics or cookies, but the host and optional YouTube players may process connection data. The policy is not a legal compliance certification.
+## Includes
+- New cinematic full-width home, shared simplified navigation on all original pages, responsive layouts and original branding.
+- Silent actual gameplay footage background, with a pause/play control and a static poster fallback. On small screens, reduced-motion settings, or data-saving connections, motion is opt-in.
+- Foundry selector with four recorded previews; Titan attack details; a recorded soundtrack/gameplay audio sample with browser playback and live spectrum.
+- Real gameplay/Titan clips, two click-to-load external trailers, current development highlights and links to all existing detail pages.
+- Website ambience selector (local display preference only) and Windows/Android downloads.
+- Privacy policy route and existing disclosures retained, with a note about locally stored visual preferences.
 
-## Source of artwork
-Exact itch.io header logo, cosmic background and original gameplay screenshots downloaded from the developer's Windows demo listing (29 Dec 2026). The icon is the existing AstroBeat branded app icon. Both official trailer URLs supplied by the developer. Store/community links verified from the itch listing and developer context.
+The Foundry and Titan selectors are informational previews, **not a playable 3D ship builder or game simulation**. New media comes from existing AstroBeat recordings, and feature availability depends on edition. The public demo and the development footage may differ.
+
+## Test locally
+Use a local HTTP server from the extracted repository root, e.g. `python -m http.server 8000`, then open `http://localhost:8000/`. The updated package reuses the previous website image assets. With only this patch extracted, the logo shows a fallback wordmark and existing gallery images may be absent. Merge with your current repository for the complete site. No autoplay audio or analytics code is added; YouTube is contacted only on trailer playback.
+
+## Privacy policy
+The original policy is based on provided development source and should still be checked against the final published Android app, actual SDKs, permissions, network behavior, data safety declaration and support/contact practices. The website now stores only the selected visual ambience using browser local storage. The original policy is not a legal compliance certification.
