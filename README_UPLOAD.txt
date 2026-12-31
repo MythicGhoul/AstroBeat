@@ -1,22 +1,16 @@
-ASTROBEAT — FLAT MEDIA PATH HOTFIX
+ASTROBEAT WEBSITE - CACHE-BUSTING UPDATE
 
-Your existing GitHub upload has flattened the original media/ folder.
-This update makes the site reference those exact files from the repository root.
+This update only changes the 12 existing HTML pages. Their CSS and JavaScript
+links now use a version based on the current content of each asset.
+There are no changes to the design, media or underlying CSS/JavaScript files.
 
-Upload all files from this ZIP to the repository root, replacing matching
-files. You DO NOT need to upload any footage or image assets again if they
-already exist at the root. This ZIP contains only the website files.
-Do not delete your existing media, logos, screenshots or other assets.
+Extract and upload the 12 HTML files directly into your AstroBeat repository
+root, replacing the existing pages. Keep all previously uploaded files.
+The interactive Foundry/Titan update must already be uploaded.
+Commit the change and wait for GitHub Pages to redeploy.
 
-The following files should already be in the SAME folder as index.html:
-  astrobeat-icon.png
-  flight.mp4, flight.webp
-  foundry-chassis.mp4, foundry-chassis.webp
-  foundry-engines.mp4, foundry-engines.webp
-  foundry-modules.mp4, foundry-modules.webp
-  foundry-paint.mp4, foundry-paint.webp
-  soundtrack-preview.m4a
-  titan.mp4, titan.webp
+Returning visitors may still need to refresh once if their HTML is cached.
+Once the new HTML is loaded, the browser sees new asset URLs and requests them.
 
-This also fixes a JavaScript error if the header image fails twice.
-After committing, wait for GitHub Pages to deploy and press Ctrl+F5.
+Future updates: change the version query of any CSS or JavaScript file that
+changes; ideally regenerate it using that file's content hash across all pages.
