@@ -10,6 +10,8 @@
 <link rel="stylesheet" href="astrobeat-layout-v3.css">
 <link rel="stylesheet" href="astrobeat-cinematic.css">
 <script src="main.js" defer></script>
+<script src="astrobeat-foundry-data.js" defer></script>
+<script src="astrobeat-experience.js" defer></script>
 </head>
 <body class="cinematic-home" data-ambience="nebula">
 <a class="skip" href="#main">Skip to content</a>
@@ -24,7 +26,7 @@
 <main id="main">
 <section class="opening" aria-labelledby="opening-title">
  <div class="opening-media" aria-hidden="true">
-  <video id="hero-video" class="motion-video" muted loop playsinline preload="none" poster="flight.webp" data-src="flight.mp4"></video>
+  
  </div>
  <div class="opening-shade"></div><div class="opening-grid"></div>
  <div class="opening-content wrap">
@@ -37,7 +39,7 @@
     <p class="platform-line">WINDOWS PC <span></span> ANDROID <span></span> STEAM PLANNED</p>
   </div>
  </div>
- <div class="opening-bottom wrap"><a class="scroll-cue" href="#game">Explore AstroBeat <span>↓</span></a><button id="motion-toggle" type="button" class="quiet-button" aria-label="Pause background animation">Ⅱ &nbsp; Pause motion</button><span class="footage-label">REAL DEVELOPMENT GAMEPLAY</span></div>
+ <div class="opening-bottom wrap"><a class="scroll-cue" href="#game">Explore AstroBeat <span>↓</span></a><span class="footage-label">CINEMATIC KEY ART</span></div>
 </section>
 <section class="signal-strip" aria-label="Game highlights"><div class="wrap signal-inner"><span>Music-driven combat</span><span>Custom ships</span><span>Multi-phase Titans</span><span>Endless Overdrive</span></div></section>
 
@@ -50,26 +52,42 @@
 </section>
 
 <section id="foundry" class="section-block foundry-section"><div class="wrap">
- <div class="section-intro split"><div><p class="eyebrow"><span></span> SHIP FOUNDRY</p><h2>Build your own<br><em>signature.</em></h2></div><p>Make your starfighter yours. Mix distinct ship parts, tune your equipped modules and personalise its colours and trim. Explore real footage of the development build below.</p></div>
- <div class="foundry-layout">
-  <div class="foundry-media footage-frame"><video id="foundry-video" controls muted playsinline preload="metadata" poster="foundry-chassis.webp" src="foundry-chassis.mp4" aria-label="Chassis customisation footage"></video><span class="media-label">ACTUAL SHIP FOUNDRY</span></div>
-  <div class="foundry-console">
-   <div class="console-title"><span>FLIGHT HANGAR</span><span class="console-indicator">● PREVIEW</span></div>
-   <div class="selector-row" role="group" aria-label="Choose a Ship Foundry footage preview">
-    <button class="selector" type="button" data-foundry="chassis" aria-pressed="true">Chassis</button>
-    <button class="selector" type="button" data-foundry="engines" aria-pressed="false">Engines</button>
-    <button class="selector" type="button" data-foundry="paint" aria-pressed="false">Paint</button>
-    <button class="selector" type="button" data-foundry="modules" aria-pressed="false">Modules</button>
+ <div class="section-intro split"><div><p class="eyebrow"><span></span> SHIP FOUNDRY</p><h2>Build your own<br><em>signature.</em></h2></div><p>Experiment with real AstroBeat hull shapes and engine parts. Rotate your ship, swap its silhouette and apply colours from the in-game palette.</p></div>
+ <div class="experience-panel">
+  <div class="ship-stage">
+   <div class="stage-top"><span class="stage-status"><i></i>INTERACTIVE SHIP PREVIEW</span><span id="ship-design-name">Vector Frame</span></div>
+   <canvas id="ship-canvas" tabindex="0" aria-label="Interactive three-dimensional ship preview. Drag to rotate or use the arrow keys.">Interactive preview is unavailable; watch the in-game footage below.</canvas>
+   <div class="stage-bottom"><span>Drag to rotate</span><div class="rotate-controls"><button type="button" id="ship-left" aria-label="Rotate ship left">←</button><button type="button" id="ship-reset">Reset view</button><button type="button" id="ship-right" aria-label="Rotate ship right">→</button></div></div>
+  </div>
+  <div class="experience-controls">
+   <div class="exp-title"><h3>Configure your ship</h3><span>Web preview</span></div>
+   <div class="experience-tabs" role="group" aria-label="Customise your starfighter"><button type="button" data-ship-tab="hull" aria-pressed="true">Hull</button><button type="button" data-ship-tab="engines" aria-pressed="false">Engines</button><button type="button" data-ship-tab="paint" aria-pressed="false">Paint</button><button type="button" data-ship-tab="modules" aria-pressed="false">Modules</button></div>
+   <div id="ship-control-content" class="control-content" aria-live="polite">
+    <label class="control-label" for="hull-select">Hull preset</label><div class="stepper"><button id="hull-prev" type="button" aria-label="Previous hull preset">‹</button><select id="hull-select"></select><button id="hull-next" type="button" aria-label="Next hull preset">›</button></div>
+    <p id="hull-parts" class="small-text"></p>
    </div>
-   <div aria-live="polite"><h3 id="foundry-title">Make the silhouette yours.</h3><p id="foundry-desc">Browse chassis designs and experiment with the shape of your ship in the Foundry.</p></div>
-   <div class="console-rule"></div><p class="small-text">Recorded in-game previews. Customisation availability depends on your build.</p><a class="ab-button ghost" href="progression.html">Explore progression <span aria-hidden="true">↗</span></a>
+   <div class="experience-note"><p>Uses selected geometry and colours from the v0.15.8 Unity Foundry. Browser rendering is illustrative; in-game lighting, unlocks and effects may differ.</p><a class="text-action" href="progression.html">Explore progression <span>↗</span></a></div>
   </div>
  </div>
+ <details class="footage-details"><summary>Watch the actual in-game Ship Foundry</summary><div class="footage-frame"><video controls muted playsinline preload="none" poster="foundry-paint.webp" src="foundry-paint.mp4" aria-label="Recorded Ship Foundry customisation"></video></div></details>
 </div></section>
 
 <section id="titans" class="section-block wrap">
- <div class="section-intro split"><div><p class="eyebrow"><span></span> TITAN ENCOUNTERS</p><h2>They don't go down<br><em>without a fight.</em></h2></div><p>Taking on a Titan means reading its warnings, changing your position and adapting as the fight evolves across multiple phases.</p></div>
- <div class="titan-layout"><div class="titan-copy"><p class="tiny-title">THREAT ANALYSIS</p><div class="titan-tabs" role="group" aria-label="Titan attack details"><button type="button" class="selector" data-titan="phases" aria-pressed="true">Phases</button><button type="button" class="selector" data-titan="mines" aria-pressed="false">Minefields</button><button type="button" class="selector" data-titan="anomalies" aria-pressed="false">Anomalies</button></div><div aria-live="polite"><h3 id="titan-title">Evolving threats</h3><p id="titan-desc">Break through each phase of a Titan battle. Watch for changing patterns and use the telegraphs to find your next opening.</p></div><a class="text-action" href="events.html">Explore encounters <span>↗</span></a></div><div class="footage-frame titan-media"><video controls muted playsinline preload="none" poster="titan.webp" src="titan.mp4" aria-label="Recorded Titan combat preview"></video><span class="media-label">ACTUAL TITAN COMBAT</span></div></div>
+ <div class="section-intro split"><div><p class="eyebrow"><span></span> TITAN ENCOUNTERS</p><h2>They don't go down<br><em>without a fight.</em></h2></div><p>Learn how the battlefield changes during Titan encounters, and see simplified animated demonstrations of the threats before you fly.</p></div>
+ <div class="experience-panel titan-experience">
+  <div class="attack-stage">
+   <div class="stage-top"><span class="stage-status"><i></i>ATTACK SIMULATION</span><span id="attack-stage-name">Multi-phase Titan</span></div>
+   <canvas id="attack-canvas" aria-label="Illustrative animation demonstrating the selected Titan encounter.">Select an encounter to read its description.</canvas>
+   <div class="stage-bottom"><span id="attack-state">Ready</span><button id="attack-replay" class="ab-button ghost" type="button">▶ Replay demonstration</button></div>
+  </div>
+  <div class="experience-controls">
+   <div class="exp-title"><h3>Threat analysis</h3><span>Choose an encounter</span></div>
+   <div class="experience-tabs" role="group" aria-label="Titan attacks"><button type="button" data-attack-tab="phases" aria-pressed="true">Phases</button><button type="button" data-attack-tab="mines" aria-pressed="false">Minefields</button><button type="button" data-attack-tab="anomalies" aria-pressed="false">Anomalies</button></div>
+   <div class="control-content" aria-live="polite"><h3 id="attack-title">Multi-phase Titan</h3><p id="attack-desc">Break through defensive phases. Watch the boss grow increasingly damaged as it changes its attack patterns.</p><div id="attack-extra"></div></div>
+   <div class="experience-note"><p>Illustrative web simulations, not recorded Titan gameplay. The full game applies its actual combat rules.</p><a class="text-action" href="events.html">Explore encounters <span>↗</span></a></div>
+  </div>
+ </div>
+ <details class="footage-details"><summary>Watch actual Titan combat</summary><div class="footage-frame"><video controls muted playsinline preload="none" poster="titan.webp" src="titan.mp4" aria-label="Recorded Titan combat"></video></div></details>
 </section>
 
 <section id="soundtrack" class="section-block audio-section"><div class="wrap audio-layout">
